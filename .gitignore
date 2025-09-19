@@ -1,0 +1,33 @@
+# VS Code
+.vscode/
+
+# Python / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+.env
+.venv/
+env/
+venv/
+
+# Dados (remova se quiser versionar)
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# Logs
+*.log
+
+# SO
+.DS_Store
+Thumbs.db
